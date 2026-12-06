@@ -9,7 +9,7 @@ on:
 
 jobs:
   on-code-change:
-    uses: Jahia/jahia-modules-action/.github/workflows/reusable-on-code-change.yml@v2
+    uses: Jahia/jahia-modules-action/.github/workflows/reusable-on-code-change.yml@main
     secrets: inherit
     with:
       module_id: default
